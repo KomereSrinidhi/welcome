@@ -1,0 +1,19 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Enter Name</title>
+</head>
+<body>
+    <input type="text" id="t1" placeholder="Enter your name">
+    <br><br>
+    <input type="button" onClick="carryName()" value="Click me">
+
+    <script>
+        function carryName() {
+            let usr = document.getElementById("t1").value;
+            localStorage.setItem("user", usr);
+            window.location.href = "welcome.html";
+        }
+    </script>
+</body>
+</html>

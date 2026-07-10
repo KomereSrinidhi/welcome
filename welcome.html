@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome Page</title>
+</head>
+<body>
+    <p id="p" style="color:red; font-size:50px; font-family:algerian"></p>
+
+    <script>
+        let usr = localStorage.getItem("user");
+        if (usr) {
+            document.getElementById("p").innerHTML = "Welcome " + usr;
+        } else {
+            document.getElementById("p").innerHTML = "No name found!";
+        }
+    </script>
+</body>
+</html>
